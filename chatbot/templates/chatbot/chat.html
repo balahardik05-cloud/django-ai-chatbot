@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Chatbot | Balasubramani D</title>
+<link rel="stylesheet" href="{% static 'chatbot/style.css' %}">
+</head>
+<body>
+<div class="chat-box">
+  <header>
+    <div class="avatar">B</div>
+    <div>
+      <h1>Balasubramani's Assistant</h1>
+      <p>Ask about skills, projects, education or contact</p>
+    </div>
+    <button id="clear-btn" title="Clear chat">Clear</button>
+  </header>
+  <main id="messages">
+    <div class="msg bot">Hello! I am Balasubramani's portfolio assistant. Ask me about his skills, projects, education, or how to contact him.</div>
+    {% for m in history %}
+    <div class="msg user">{{ m.user_message }}</div>
+    <div class="msg bot">{{ m.bot_reply }}</div>
+    {% endfor %}
+  </main>
+  <div class="quick">
+    <button data-q="What are his skills?">Skills</button>
+    <button data-q="Show his projects">Projects</button>
+    <button data-q="Where did he study?">Education</button>
+    <button data-q="Is he open to work?">Open to work?</button>
+    <button data-q="How can I contact him?">Contact</button>
+  </div>
+  <form id="chat-form">
+    {% csrf_token %}
+    <input id="chat-input" type="text" placeholder="Type your message..." autocomplete="off" required>
+    <button type="submit">Send</button>
+  </form>
+  <footer style="text-align:center;font-size:12px;color:#64748b;padding:0 0 12px;">Built by Balasubramani D · Python · Django · MySQL</footer>
+</div>
+<script src="{% static 'chatbot/chat.js' %}"></script>
+</body>
+</html>
