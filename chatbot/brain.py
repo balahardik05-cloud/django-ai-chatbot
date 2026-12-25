@@ -13,7 +13,7 @@ import re
 INTENTS = [
     ('contact', ['contact', 'email', 'mail', 'phone', 'number', 'reach', 'linkedin', 'github'],
      "You can reach Balasubramani at balahardik05@gmail.com. "
-     "LinkedIn: linkedin.com/in/balasubramani-d-a3768a288 | "
+     "LinkedIn: linkedin.com/in/balasubramani-d-fullstack | "
      "GitHub: github.com/balahardik05-cloud | "
      "Portfolio: myportfolio-eight-henna-71.vercel.app"),
     ('skills', ['skill', 'skills', 'technology', 'technologies', 'tech', 'stack', 'know', 'languages'],
