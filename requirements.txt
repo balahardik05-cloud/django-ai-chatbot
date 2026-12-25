@@ -1,3 +1,7 @@
 Django>=5.0,<6.0
 PyMySQL>=1.1
 # mysqlclient  # optional, for MySQL instead of PyMySQL
+
+gunicorn
+
+whitenoise
